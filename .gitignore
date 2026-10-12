@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+captures/
+STATUS.txt
+.venv/
+.idea/
+.vscode/

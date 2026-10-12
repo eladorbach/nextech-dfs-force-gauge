@@ -1,0 +1,25 @@
+{
+  "schema": "dfs-gauge-protocol/1",
+  "source": "Nextech DFS Series User's Manual Rev 3.8 (2016), commands p10, 38400 8N1 p18; NexGraph Python reference",
+  "serial_format": "8N1",
+  "baud_candidates": [
+    38400
+  ],
+  "timeout_s": 1.8,
+  "identity_patterns": [
+    "\\bDFS(?:\\s*-?\\s*\\d+)?\\b"
+  ],
+  "read_only_modes": [
+    "live",
+    "peak_tension",
+    "peak_compression",
+    "memory"
+  ],
+  "commands": {
+    "identify": "!",
+    "live": "l",
+    "peak_tension": "p",
+    "peak_compression": "c",
+    "memory": "d"
+  }
+}
