@@ -1,0 +1,22 @@
+{
+  "title": "Nextech DFS Series Live Force Readings",
+  "description": "Python tools for serial acquisition of live force measurements from a Nextech DFS force gauge, with recorded hardware test evidence and an Arduino example.",
+  "creators": [
+    {
+      "name": "Orbach, Elad",
+      "orcid": "0009-0001-5481-9359",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Force measurement",
+    "Instrumentation",
+    "Serial communication",
+    "Python",
+    "Arduino"
+  ]
+}
