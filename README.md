@@ -1,5 +1,10 @@
 # Nextech DFS Series — live force readings (Python, Jetson, Arduino)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24706838.svg)](https://doi.org/10.5281/zenodo.24706838)
+
+**Citation:** [All versions](https://doi.org/10.5281/zenodo.24706838) · [v1.0.0](https://doi.org/10.5281/zenodo.24706839) · [ORCID](https://orcid.org/0009-0001-5481-9359)
+
+
 **Verified on real hardware:** a Nextech DFS gauge connected to NVIDIA Jetson AGX Xavier returned the following readings through an FTDI USB-serial interface on **2026-10-12**:
 
 ```text
